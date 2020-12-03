@@ -1,4 +1,4 @@
-## Event Types
+# Event Types
 
 This Discord Bot is using EventGrid to send all Discord Events to any subscriber interested. It also listens to EventGrid to receive messages back for processing, currently the return message is the only value that is configured. Below is a list of all the event types, subjects and payloads sent by the proxy service. Payloads are defined in the entities section of the DNetUtils project.
 
